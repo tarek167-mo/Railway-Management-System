@@ -59,7 +59,7 @@ Key database features used:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/railway-management-system.git
+   git clone [https://github.com/your-username/railway-management-system.git]
    ```
 
 2. **Set up the Oracle Database**
